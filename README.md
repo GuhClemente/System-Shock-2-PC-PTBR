@@ -4,6 +4,8 @@
 
 **Projeto por [@GuhClemente](https://youtube.com/@GuhClemente)**
 
+**Discord:** [Guh and Friends](https://discord.gg/rUDHaXDTPD), para falar das traduções, e [Karamelo Emu](https://discord.gg/tXKCvvybWq), para o emulador.
+
 > **Em andamento, ainda sem download.** Quando sair, ele aparece nesta página.
 
 | ![](imagens/tela1.png) | ![](imagens/tela2.png) | ![](imagens/tela3.png) |
