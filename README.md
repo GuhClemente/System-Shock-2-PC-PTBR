@@ -31,6 +31,7 @@ Todas as traduções estão na [central de jogos em português](https://github.c
 ## Créditos e avisos
 
 - Projeto: [@GuhClemente](https://youtube.com/@GuhClemente)
+- **Esquecemos de alguém?** Se você ajudou e seu nome não está aqui, fale com a gente no [Discord](https://discord.gg/rUDHaXDTPD) ou [por aqui](https://github.com/GuhClemente/System-Shock-2-PC-PTBR/issues), que colocamos o seu crédito.
 - Projeto de fã, grátis e sem fins comerciais. *System Shock 2*, suas imagens, músicas e marcas pertencem aos seus respectivos donos, que não têm ligação com este trabalho.
 - O jogo não vem junto e não será distribuído aqui.
 
